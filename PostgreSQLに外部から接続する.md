@@ -1,9 +1,9 @@
-環境
-Windows Server 2022
-PostgreSQL 14.2
+環境  
+* Windows Server 2022  
+* PostgreSQL 14.2  
 
-ホストPC　Windows10（IP:192.168.137.1）
-ゲストPC Windows Server 2022（IP:192.168.137.2）
+* ホストPC　Windows10（IP:192.168.137.1）
+* ゲストPC Windows Server 2022（IP:192.168.137.2）
 
 
 # 外部接続を行う
