@@ -11,9 +11,9 @@ PostgreSQL 14.2
 postgreSQLをインストールするサーバにて%POSGREAQL%\PostgreSQL\14\data直下にあるpostgresql.confを開き、60行目付近にある「listen_addresses」の値を変更する。
 この設定はサーバ側の接続を受け付けるIPアドレスの設定である。
 
-  #------------------------------------------------------------------------------
-  # CONNECTIONS AND AUTHENTICATION
-  #------------------------------------------------------------------------------
+'''  #------------------------------------------------------------------------------
+'''# CONNECTIONS AND AUTHENTICATION
+'''#------------------------------------------------------------------------------
 
 # - Connection Settings -
 listen_addresses = 'localhost'	# what IP address(es) to listen on;
